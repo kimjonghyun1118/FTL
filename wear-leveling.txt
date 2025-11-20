@@ -1,0 +1,5 @@
+Running Time: 24262.867 ms
+Variation of erase count : 254976.048951 
+Total # of program:	2714897 	 running time: 542979400.000000
+Total # of read:	1563260 	 running time: 39081500.000000
+Total # of erase:	24294 	 running time: 36441000.000000

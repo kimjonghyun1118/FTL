@@ -1,0 +1,33 @@
+﻿  address_translation.cpp
+C:\Users\shlee\Desktop\과제들\마프조교_2021\프로젝트\2021_MP_Project\address_translation.cpp(151,9): warning C4101: 'j' :참조되지 않은 지역 변수입니다.
+  ftl.cpp
+C:\Users\shlee\Desktop\과제들\마프조교_2021\프로젝트\2021_MP_Project\ftl.cpp(18,29): warning C4018: '>': signed 또는 unsigned가 일치하지 않습니다.
+C:\Users\shlee\Desktop\과제들\마프조교_2021\프로젝트\2021_MP_Project\ftl.cpp(8,14): warning C4101: 'page' :참조되지 않은 지역 변수입니다.
+C:\Users\shlee\Desktop\과제들\마프조교_2021\프로젝트\2021_MP_Project\ftl.cpp(9,8): warning C4101: 'location' :참조되지 않은 지역 변수입니다.
+C:\Users\shlee\Desktop\과제들\마프조교_2021\프로젝트\2021_MP_Project\ftl.cpp(7,7): warning C4101: 'i' :참조되지 않은 지역 변수입니다.
+C:\Users\shlee\Desktop\과제들\마프조교_2021\프로젝트\2021_MP_Project\ftl.cpp(8,7): warning C4101: 'block' :참조되지 않은 지역 변수입니다.
+C:\Users\shlee\Desktop\과제들\마프조교_2021\프로젝트\2021_MP_Project\ftl.cpp(66,28): warning C4018: '>': signed 또는 unsigned가 일치하지 않습니다.
+C:\Users\shlee\Desktop\과제들\마프조교_2021\프로젝트\2021_MP_Project\ftl.cpp(56,14): warning C4101: 'page' :참조되지 않은 지역 변수입니다.
+C:\Users\shlee\Desktop\과제들\마프조교_2021\프로젝트\2021_MP_Project\ftl.cpp(57,8): warning C4101: 'location' :참조되지 않은 지역 변수입니다.
+C:\Users\shlee\Desktop\과제들\마프조교_2021\프로젝트\2021_MP_Project\ftl.cpp(56,7): warning C4101: 'block' :참조되지 않은 지역 변수입니다.
+  garbage_collection.cpp
+  initialization.cpp
+C:\Users\shlee\Desktop\과제들\마프조교_2021\프로젝트\2021_MP_Project\initialization.cpp(6,9): warning C4101: 'j' :참조되지 않은 지역 변수입니다.
+  main.cpp
+C:\Users\shlee\Desktop\과제들\마프조교_2021\프로젝트\2021_MP_Project\main.cpp(46,14): warning C4018: '<': signed 또는 unsigned가 일치하지 않습니다.
+C:\Users\shlee\Desktop\과제들\마프조교_2021\프로젝트\2021_MP_Project\main.cpp(25,13): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\shlee\Desktop\과제들\마프조교_2021\프로젝트\2021_MP_Project\main.cpp(26,15): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\shlee\Desktop\과제들\마프조교_2021\프로젝트\2021_MP_Project\main.cpp(37,8): warning C4996: 'fscanf': This function or variable may be unsafe. Consider using fscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\shlee\Desktop\과제들\마프조교_2021\프로젝트\2021_MP_Project\main.cpp(45,4): warning C4996: 'fscanf': This function or variable may be unsafe. Consider using fscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\shlee\Desktop\과제들\마프조교_2021\프로젝트\2021_MP_Project\main.cpp(47,5): warning C4996: 'fscanf': This function or variable may be unsafe. Consider using fscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\shlee\Desktop\과제들\마프조교_2021\프로젝트\2021_MP_Project\main.cpp(50,4): warning C4996: 'fscanf': This function or variable may be unsafe. Consider using fscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\shlee\Desktop\과제들\마프조교_2021\프로젝트\2021_MP_Project\main.cpp(53,4): warning C4996: 'fscanf': This function or variable may be unsafe. Consider using fscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\shlee\Desktop\과제들\마프조교_2021\프로젝트\2021_MP_Project\main.cpp(83,16): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\shlee\Desktop\과제들\마프조교_2021\프로젝트\2021_MP_Project\main.cpp(93,18): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  nand_command.cpp
+C:\Users\shlee\Desktop\과제들\마프조교_2021\프로젝트\2021_MP_Project\nand_command.cpp(7,17): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  코드를 생성하고 있습니다.
+  Previous IPDB not found, fall back to full compilation.
+  All 30 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  코드를 생성했습니다.
+  MP_Project.vcxproj -> C:\Users\shlee\Desktop\과제들\마프조교_2021\프로젝트\2021_MP_Project\Release\MP_Project.exe
